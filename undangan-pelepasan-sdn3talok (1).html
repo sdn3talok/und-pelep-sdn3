@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pelepasan Siswa Kelas VI — SD Negeri 3 Talok 2025/2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  /* ── Palette ──────────────────────────────────────
+     Cream/Off-white : #F5F4F1
+     Teal muted      : #5E9EA0
+     Charcoal dark   : #2D3340
+     Coral/Orange    : #FF5722
+  ───────────────────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream:   #F5F4F1;
+    --teal:    #5E9EA0;
+    --teal-lt: #8BBCBE;
+    --dark:    #2D3340;
+    --coral:   #FF5722;
+    --mid:     #556070;
+    --border:  #D8D5CF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── HEADER / HERO ───────────────────────────────── */
+  header {
+    background: var(--dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 72px 24px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--coral);
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 40px;
+    background: var(--cream);
+    clip-path: ellipse(55% 100% at 50% 100%);
+  }
+
+  .school-label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--teal-lt);
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 7vw, 72px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+  }
+
+  .hero-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(16px, 3vw, 22px);
+    color: var(--teal-lt);
+    margin-bottom: 24px;
+  }
+
+  .hero-year {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 2px;
+    padding: 6px 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  /* ── WRAPPER ─────────────────────────────────────── */
+  .wrapper {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── SECTION ─────────────────────────────────────── */
+  section { padding: 56px 0; }
+  section + section { border-top: 1px solid var(--border); }
+
+  .section-eye {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--coral);
+    margin-bottom: 10px;
+  }
+
+  .section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 28px;
+  }
+
+  /* ── INVITATION CARD ──────────────────────────────── */
+  .invite-card {
+    background: var(--dark);
+    color: var(--cream);
+    border-radius: 4px;
+    padding: 48px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .invite-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--teal), var(--coral));
+  }
+  .invite-greeting {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--teal-lt);
+    margin-bottom: 28px;
+  }
+  .invite-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 4vw, 26px);
+    font-weight: 600;
+    margin-bottom: 32px;
+    line-height: 1.4;
+  }
+  .invite-body {
+    font-size: 14px;
+    line-height: 1.9;
+    color: rgba(245,244,241,0.8);
+    margin-bottom: 36px;
+  }
+  .event-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 8px;
+  }
+  .event-detail {
+    background: rgba(255,255,255,0.05);
+    padding: 20px 16px;
+    text-align: center;
+  }
+  .event-detail .label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--teal-lt);
+    margin-bottom: 6px;
+  }
+  .event-detail .value {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  /* ── RUNDOWN TABLE ────────────────────────────────── */
+  .rundown-list {
+    list-style: none;
+  }
+  .rundown-item {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
+    transition: background 0.15s;
+  }
+  .rundown-item:first-child { border-top: 1px solid var(--border); }
+  .rundown-time {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--teal);
+    letter-spacing: 0.5px;
+    padding-top: 2px;
+  }
+  .rundown-acara {
+    font-size: 14px;
+    color: var(--dark);
+    font-weight: 400;
+  }
+  .rundown-petugas {
+    font-size: 12px;
+    color: var(--mid);
+    margin-top: 3px;
+  }
+
+  /* ── GUEST LIST ───────────────────────────────────── */
+  .guest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .guest-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    padding: 16px 20px;
+    font-size: 14px;
+    color: var(--dark);
+    border-left: 3px solid var(--teal);
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .guest-card:hover {
+    border-left-color: var(--coral);
+    transform: translateY(-1px);
+  }
+
+  /* ── PANITIA ─────────────────────────────────────── */
+  .panitia-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .panitia-table th {
+    text-align: left;
+    font-weight: 500;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--mid);
+    padding: 0 16px 12px 0;
+    border-bottom: 2px solid var(--dark);
+  }
+  .panitia-table td {
+    padding: 13px 16px 13px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--dark);
+    vertical-align: top;
+  }
+  .panitia-table td:first-child {
+    font-weight: 500;
+    color: var(--mid);
+    white-space: nowrap;
+    width: 200px;
+  }
+
+  /* ── CORAL ACCENT BAR ─────────────────────────────── */
+  .accent-bar {
+    background: var(--coral);
+    color: white;
+    text-align: center;
+    padding: 40px 24px;
+  }
+  .accent-bar p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(18px, 3.5vw, 26px);
+    line-height: 1.5;
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  /* ── FOOTER ──────────────────────────────────────── */
+  footer {
+    background: var(--dark);
+    color: rgba(245,244,241,0.5);
+    text-align: center;
+    padding: 36px 24px;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+  }
+  footer strong { color: var(--cream); }
+
+  /* ── NAV ─────────────────────────────────────────── */
+  nav {
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 24px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .nav-brand {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--dark);
+    margin-right: auto;
+    text-decoration: none;
+  }
+  nav a {
+    font-size: 12px;
+    color: var(--mid);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: color 0.15s;
+  }
+  nav a:hover { color: var(--coral); }
+
+  @media (max-width: 600px) {
+    .invite-card { padding: 32px 24px; }
+    .rundown-item { grid-template-columns: 1fr; gap: 4px; }
+    .rundown-time { font-size: 10px; }
+    nav a { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="#">SDN 3 Talok</a>
+    <a href="#undangan">Undangan</a>
+    <a href="#rundown">Acara</a>
+    <a href="#panitia">Panitia</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header>
+  <div class="school-label">SD Negeri 3 Talok · Kecamatan Turen · Kabupaten Malang</div>
+  <h1 class="hero-title">Pelepasan<br>Siswa Kelas VI</h1>
+  <p class="hero-subtitle">Wisuda & Perpisahan</p>
+  <span class="hero-year">Tahun Ajaran 2025 / 2026</span>
+</header>
+
+<!-- UNDANGAN -->
+<section id="undangan">
+  <div class="wrapper">
+    <div class="section-eye">Undangan Resmi</div>
+    <h2 class="section-heading">Kepada Yth. Tamu Undangan</h2>
+
+    <div class="invite-card">
+      <p class="invite-greeting">Dengan hormat,</p>
+      <p class="invite-name" id="guest-name">Kepala Sekolah, Dewan Guru, dan Panitia<br>SD Negeri 3 Talok</p>
+      <p class="invite-body">
+        Mengundang Bapak/Ibu untuk hadir dalam<br>
+        <strong>Upacara Pelepasan dan Wisuda Siswa Kelas VI</strong><br>
+        SD Negeri 3 Talok Tahun Ajaran 2025/2026.<br><br>
+        Kehadiran Bapak/Ibu merupakan kehormatan<br>dan dukungan berharga bagi para wisudawan kami.
+      </p>
+      <div class="event-details">
+        <div class="event-detail">
+          <div class="label">Hari / Tanggal</div>
+          <div class="value">Rabu, 17 Juni 2026</div>
+        </div>
+        <div class="event-detail">
+          <div class="label">Waktu</div>
+          <div class="value">07.00 WIB – Selesai</div>
+        </div>
+        <div class="event-detail">
+          <div class="label">Tempat</div>
+          <div class="value">Aula SDN 3 Talok</div>
+        </div>
+        <div class="event-detail">
+          <div class="label">Dresscode</div>
+          <div class="value">Formal / Batik</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RUNDOWN -->
+<section id="rundown">
+  <div class="wrapper">
+    <div class="section-eye">Susunan Acara</div>
+    <h2 class="section-heading">Rangkaian Kegiatan</h2>
+    <ul class="rundown-list">
+      <li class="rundown-item">
+        <span class="rundown-time">07.00 – 07.30</span>
+        <div>
+          <div class="rundown-acara">Pra Acara</div>
+          <div class="rundown-petugas">Pak Ludy, Pak Bagas</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">07.30 – 08.00</span>
+        <div>
+          <div class="rundown-acara">Kirab Wisudawan dan Wisudawati</div>
+          <div class="rundown-petugas">Bu Is, Bu Ani, Bu Dimas</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">08.00 – 08.05</span>
+        <div>
+          <div class="rundown-acara">Menyanyikan Lagu Indonesia Raya</div>
+          <div class="rundown-petugas">Bu Maya (Dirigen)</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">08.05 – 08.10</span>
+        <div>
+          <div class="rundown-acara">Penampilan Tari Semut</div>
+          <div class="rundown-petugas">Siswa Kelas 1 dan 2</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">08.10 – 08.15</span>
+        <div>
+          <div class="rundown-acara">Pembukaan oleh MC</div>
+          <div class="rundown-petugas">Bu Ria dan Pak Fahmi</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">08.15 – 08.20</span>
+        <div>
+          <div class="rundown-acara">Pembacaan Ayat Suci Al-Qur'an</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">08.20 – 08.25</span>
+        <div>
+          <div class="rundown-acara">Sambutan Perwakilan Guru Kelas 6</div>
+          <div class="rundown-petugas">Bu Iskandarini</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">08.25 – 09.15</span>
+        <div>
+          <div class="rundown-acara">Pembacaan SK Kelulusan & Prosesi Pelepasan Siswa Kelas VI</div>
+          <div class="rundown-petugas">Pembaca SK: Bu Umu · MC: Bu Ria & Pak Fahmi · Wali Kelas 6A & 6B</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">09.15 – 09.30</span>
+        <div>
+          <div class="rundown-acara">Sambutan Kepala Sekolah & Penyerahan Simbolis</div>
+          <div class="rundown-petugas">Bu Ise Dwi Erliningsih, S.Pd · Penerima: Achmad Dito & Vicka Dewi</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">09.30 – 09.35</span>
+        <div>
+          <div class="rundown-acara">Sambutan Wakil Wali Murid Kelas 6</div>
+          <div class="rundown-petugas">Perwakilan Wali Murid</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">09.35 – 09.45</span>
+        <div>
+          <div class="rundown-acara">Penampilan Dongeng</div>
+          <div class="rundown-petugas">Dirga (Kelas 3)</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">09.45 – 09.50</span>
+        <div>
+          <div class="rundown-acara">Sambutan Komite SD Negeri 3 Talok</div>
+          <div class="rundown-petugas">Drs. H. Abdulloh</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">09.50 – 09.55</span>
+        <div>
+          <div class="rundown-acara">Sambutan Pengawas SD Kecamatan Turen</div>
+          <div class="rundown-petugas">Pengawas SD Kec. Turen</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">09.55 – 10.00</span>
+        <div>
+          <div class="rundown-acara">Menyanyi Lagu JUMBO</div>
+          <div class="rundown-petugas">Dira (Kelas 4)</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.00 – 10.05</span>
+        <div>
+          <div class="rundown-acara">Sambutan Bapak Kepala Desa Talok</div>
+          <div class="rundown-petugas">Kepala Desa Talok</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.05 – 10.15</span>
+        <div>
+          <div class="rundown-acara">Paduan Suara Kelas 6 & Prosesi Sungkeman</div>
+          <div class="rundown-petugas">Siswa Kelas 6</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.15 – 10.40</span>
+        <div>
+          <div class="rundown-acara">Penampilan Tari Mapeken</div>
+          <div class="rundown-petugas">Siswa Kelas 5</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.40 – 10.45</span>
+        <div>
+          <div class="rundown-acara">Sambutan Perwakilan Siswa Kelas 6</div>
+          <div class="rundown-petugas">Razka Aila</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.45 – 10.50</span>
+        <div>
+          <div class="rundown-acara">Sambutan Perwakilan Siswa Kelas 5</div>
+          <div class="rundown-petugas">Keisha Aqilla</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.50 – 10.55</span>
+        <div>
+          <div class="rundown-acara">Pemutaran Video Dokumenter</div>
+          <div class="rundown-petugas">Pak Rafid, Bu Dimas</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">10.55 – 11.00</span>
+        <div>
+          <div class="rundown-acara">Apresiasi Siswa & Penyerahan Piala</div>
+          <div class="rundown-petugas">Tamu undangan yang ditunjuk MC · Pembawa Baki: Bu Anisa, Bu Dimas</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">11.00 – 11.10</span>
+        <div>
+          <div class="rundown-acara">Menyanyikan Lagu Padamu Negeri</div>
+          <div class="rundown-petugas">Bu Maya (Dirigen)</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">11.10 – 11.15</span>
+        <div>
+          <div class="rundown-acara">Doa Penutup</div>
+          <div class="rundown-petugas">Drs. H. Abdulloh</div>
+        </div>
+      </li>
+      <li class="rundown-item">
+        <span class="rundown-time">11.15 – 11.30</span>
+        <div>
+          <div class="rundown-acara">Penutup & Sesi Foto Bersama</div>
+          <div class="rundown-petugas">Bu Ria & Pak Fahmi (MC) · Sie. Dokumentasi</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ACCENT QUOTE -->
+<div class="accent-bar">
+  <p>"Selamat menempuh perjalanan baru.<br>Bangga selalu menjadi bagian dari cerita kalian."</p>
+</div>
+
+
+
+<!-- PANITIA -->
+<section id="panitia">
+  <div class="wrapper">
+    <div class="section-eye">Kepanitiaan</div>
+    <h2 class="section-heading">Susunan Panitia</h2>
+    <table class="panitia-table">
+      <thead>
+        <tr>
+          <th>Jabatan</th>
+          <th>Nama / Keterangan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Penanggung Jawab</td><td>Bu Ise Dwi Erliningsih, S.Pd (Kepala Sekolah)</td></tr>
+        <tr><td>Ketua Panitia</td><td>Bu Umu</td></tr>
+        <tr><td>Sekretaris</td><td>Bu Rini</td></tr>
+        <tr><td>Bendahara</td><td>Bu Dini Anggita</td></tr>
+        <tr><td>Sie. Acara</td><td>Bu Maya (Koordinator), Bu Istyorini, Bu Anisa</td></tr>
+        <tr><td>Sie. Konsumsi</td><td>Bu Dwi (Koordinator), Bu Faita, Bu Yuda, Paguyuban</td></tr>
+        <tr><td>Sie. Sarpras & Operator</td><td>Pak Ludy (Koordinator), Pak Emir, Pak Umar</td></tr>
+        <tr><td>Sie. Dokumentasi</td><td>Pak Rafid (Koordinator), Bu Dimas</td></tr>
+        <tr><td>Keamanan</td><td>Pak Ludy, Pak Bagas</td></tr>
+        <tr><td>Dirigen</td><td>Bu Maya</td></tr>
+        <tr><td>MC</td><td>Bu Ria dan Pak Fahmi</td></tr>
+        <tr><td>Doa Penutup</td><td>Drs. H. Abdulloh (Ketua Komite)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <strong>SD Negeri 3 Talok</strong> · Kecamatan Turen, Kabupaten Malang, Jawa Timur<br>
+  <span style="margin-top:8px;display:inline-block;">Pelepasan Siswa Kelas VI · Tahun Ajaran 2025/2026</span>
+</footer>
+
+<script>
+  // Personalisasi nama tamu dari URL parameter
+  const params = new URLSearchParams(window.location.search);
+  const guestName = params.get('nama');
+  
+  if (guestName) {
+    const nameElement = document.getElementById('guest-name');
+    nameElement.innerHTML = guestName;
+    document.title = `Undangan untuk ${guestName} — SD Negeri 3 Talok`;
+  }
+</script>
+
+</body>
+</html>
